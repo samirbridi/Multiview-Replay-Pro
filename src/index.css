@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+    --animate-panZoom: panZoom 60s ease-in-out infinite alternate;
+}
+
+@keyframes panZoom {
+    0% { transform: scale(1) translate(0, 0); }
+    50% { transform: scale(1.1) translate(-2%, 2%); }
+    100% { transform: scale(1.05) translate(2%, -1%); }
+}

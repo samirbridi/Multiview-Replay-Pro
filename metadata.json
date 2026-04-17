@@ -1,0 +1,6 @@
+{
+  "name": "Multiview Replay Pro",
+  "description": "A web-based multiview interface compatible with vMix and OBS, featuring tally lights, preview/program switching, and a customizable layout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
